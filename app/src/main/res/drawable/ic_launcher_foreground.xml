@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Newspaper / news icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,25 L78,25 C80.2,25 82,26.8 82,29 L82,79 C82,81.2 80.2,83 78,83 L30,83 C27.8,83 26,81.2 26,79 L26,29 C26,26.8 27.8,25 30,25 Z" />
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M34,36 L74,36 L74,42 L34,42 Z" />
+    <path
+        android:fillColor="#90CAF9"
+        android:pathData="M34,48 L56,48 L56,70 L34,70 Z" />
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M60,48 L74,48 L74,52 L60,52 Z" />
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M60,56 L74,56 L74,60 L60,60 Z" />
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M60,64 L74,64 L74,68 L60,68 Z" />
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M34,74 L74,74 L74,78 L34,78 Z" />
+</vector>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- These colour values mirror Color.kt and are used by the XML theme only.
+         All Compose UI colours are defined in ui/theme/Color.kt -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="accent">#F9A825</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="surface_light">#F5F7FA</color>
+    <color name="surface_dark">#1A1C22</color>
+    <color name="error">#D32F2F</color>
+</resources>

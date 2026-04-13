@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pro News Discovery</string>
+    <string name="home_title">Pro News</string>
+    <string name="search_hint">Search news…</string>
+    <string name="open_in_browser">Open in Browser</string>
+    <string name="share">Share</string>
+    <string name="retry">Retry</string>
+    <string name="offline_message">You\'re offline — showing cached news.</string>
+    <string name="no_articles">No articles found.</string>
+    <string name="loading">Loading…</string>
+    <string name="back">Back</string>
+    <string name="by_author">By %1$s</string>
+    <string name="search_placeholder">Start typing to search articles…</string>
+</resources>
